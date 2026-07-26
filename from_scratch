@@ -1,0 +1,142 @@
+//Reversing the number
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a number: ");
+        int n = sc.nextInt();
+        int reverse = 0;
+
+        while(n != 0) {
+            int digit = n % 10;
+            reverse = reverse * 10 + digit;
+            n = n / 10;
+        }
+        System.out.println(reverse);
+        sc.close();
+        }
+}
+
+//Palindrome checker
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a number: ");
+        int n = sc.nextInt();
+        int reverse = 0;
+        int original = n;
+
+        while(n != 0) {
+            int digit = n % 10;
+            reverse = reverse * 10 + digit;
+            n = n / 10;
+        }
+        System.out.println(reverse);
+
+        if(original == reverse) {
+            System.out.println("It is a palindrome");
+        }else{
+            System.out.println("It is not a palindrome");
+
+            sc.close();
+        }
+        }
+    }
+
+    //Sum of all the digits
+
+    import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a number: ");
+        int n = sc.nextInt();
+
+        int sum = 0;
+
+        while(n != 0) {
+            int digit = n % 10;
+            sum += digit;
+            n = n / 10;
+        }
+        System.out.println(sum);
+
+        sc.close();
+        }
+}
+
+//counting all digits
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+
+        n = Math.abs(n);
+
+        if (n == 0) {
+            System.out.println("Digits = 1");
+            sc.close();
+            return;
+        }
+
+        int count = 0;
+
+        while (n != 0) {
+            count++;
+            n = n / 10;
+        }
+
+        System.out.println("Digits = " + count);
+
+        sc.close();
+    }
+}
+
+//product of digits
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+
+        n = Math.abs(n);
+
+        if (n == 0) {
+            System.out.println("Product of digits: 0");
+            sc.close();
+            return;
+        }
+
+        int product = 1;
+
+        while (n != 0) {
+            int digit = n % 10;
+            product *= digit;
+            n /= 10;
+        }
+
+        System.out.println("Product of digits: " + product);
+
+        sc.close();
+    }
+}
+
+
+    
